@@ -1,5 +1,4 @@
 # springer-data-engineer-referral-project
-Take-Home Test for Data Engineer Intern
 
 This project implements a complete data profiling, transformation, fraud-detection logic, and reporting pipeline for Springer Capital’s user referral program.
 The solution is built using Python (Pandas) and packaged with Docker, following all instructions provided in the assignment PDF.
